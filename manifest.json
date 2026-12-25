@@ -1,0 +1,32 @@
+{
+  "id": "/kova-6040-app/",
+  "name": "Kova 60/40",
+  "short_name": "Kova",
+  "description": "Control de finanzas personales 60/40 100% local.",
+  "start_url": "/kova-6040-app/",
+  "scope": "/kova-6040-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070a12",
+  "theme_color": "#070a12",
+  "icons": [
+    {
+      "src": "/kova-6040-app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kova-6040-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kova-6040-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
